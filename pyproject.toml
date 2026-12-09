@@ -1,0 +1,25 @@
+[project]
+name = "unitconv"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "coverage>=7.18.0",
+    "pytest>=9.2.0",
+]
+
+[tool.coverage.run]
+branch = true
+include = ["unitconv.py"]
+
+[tool.coverage.report]
+show_missing = true
+
+[tool.coverage.html]
+directory = "htmlcov"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
